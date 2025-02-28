@@ -1,8 +1,10 @@
-## Eurohouse Background Collection
+# Eurohouse Background Collection
+
+A premium quality, aesthetic wallpapers for every moment of your life.
 
 ![Collage](https://github.com/eurohouse/mascarpone/blob/main/mascarpone.collage.png?raw=true)
 
-### Composition
+## Your Unforgettable Spa Vacation
 
 The first series in this collection consists predominantly of European wallpapers, with special focus on the first spa resort in history that is located in Belgium. Other photos in these series are made in Paris, Versailles, Venezia, Swiss alps and more European locations.
 
